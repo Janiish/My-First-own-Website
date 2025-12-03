@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Janiish — Personal Portfolio (static)
 
 This is a modern, responsive, dark-mode personal portfolio for *Janiish* (engineering student at Anna University). It's a static website — open `index.html` in your browser or use a static server.
@@ -26,3 +27,7 @@ Customization
 - Add images to an `assets/` folder and include them in the markup.
 
 Want me to deploy this (GitHub Pages) or convert to a React/Next.js starter? Ask and I’ll scaffold it.
+=======
+# My-First-own-Website
+Just my first website
+>>>>>>> 54d4f02ab121e82f92d075887952b441c3e86e45
