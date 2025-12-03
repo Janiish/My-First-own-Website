@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Janiish — Full-Stack Developer</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#hero">Janiish</a>
+        <nav class="nav" id="nav">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">☰</button>
+      </div>
+    </header>
+
+    <main>
+      <section id="hero" class="hero">
+        <div class="container hero-grid">
+          <div class="hero-text">
+            <h1 class="name">Hi, I’m <span class="accent">Janiish</span></h1>
+            <p class="tagline">Full-Stack Developer | AI Enthusiast | Tech Builder</p>
+            <p class="lead">Engineering student passionate about building innovative tech solutions — mobile apps, AI/ML experiments and embedded systems.</p>
+            <div class="hero-ctas">
+              <a class="btn primary" href="#projects">View My Work</a>
+              <a class="btn ghost" href="#contact">Let’s Connect</a>
+            </div>
+          </div>
+          <div class="hero-visual" aria-hidden="true">
+            <div class="card visual-card">
+              <svg class="device" viewBox="0 0 240 160" xmlns="http://www.w3.org/2000/svg">
+                <rect x="4" y="8" width="232" height="144" rx="12" fill="url(#g)"/>
+                <rect x="14" y="20" width="212" height="108" rx="6" fill="#071226"/>
+                <g fill="#08f7a0" opacity="0.95">
+                  <rect x="28" y="36" width="140" height="14" rx="4" />
+                  <rect x="28" y="60" width="180" height="8" rx="4" />
+                  <rect x="28" y="76" width="110" height="8" rx="4" />
+                </g>
+                <defs>
+                  <linearGradient id="g" x1="0" x2="1">
+                    <stop offset="0" stop-color="#071226"/>
+                    <stop offset="1" stop-color="#071226" stop-opacity="0.6"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+              <div class="doodle" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section about">
+        <div class="container">
+          <h2>About Me</h2>
+          <div class="about-grid">
+            <div>
+              <p>I'm an engineering student at Anna University, Chennai, passionate about building innovative tech solutions across mobile, web and hardware.</p>
+              <p><strong>Interests:</strong> Mobile app development (Android/Flutter), AI/ML, Full-stack web development, Hardware projects (ESP32, IoT), 3D printing, coding.</p>
+              <p><strong>Hobbies:</strong> Gaming (BGMI, Free Fire), origami, exploring tech tutorials.</p>
+              <p><strong>Career Goal:</strong> Join Google or top product companies as a Data Scientist / AI Product Manager.</p>
+            </div>
+            <div class="mini-card">
+              <h3>Quick Facts</h3>
+              <ul class="facts">
+                <li>18 years old — B.E. Computer Science</li>
+                <li>Location: Chennai, Anna University</li>
+                <li>Active on LeetCode & HackerEarth</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section skills">
+        <div class="container">
+          <h2>Technical Skills</h2>
+          <div class="skills-grid">
+            <div class="skill-card">
+              <h4>Languages</h4>
+              <p>Java, C, C++, Kotlin, Python, JavaScript/React, Dart/Flutter</p>
+            </div>
+            <div class="skill-card">
+              <h4>Frameworks</h4>
+              <p>Flutter, Android Studio, React</p>
+            </div>
+            <div class="skill-card">
+              <h4>Tools</h4>
+              <p>VS Code, JetBrains IDEs, GitHub, Arduino IDE</p>
+            </div>
+            <div class="skill-card">
+              <h4>Specialties</h4>
+              <p>Data Structures, Mobile Development, AI/ML fundamentals</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section projects">
+        <div class="container">
+          <h2>Featured Projects</h2>
+          <div class="projects-grid">
+            <article class="project-card">
+              <h3>Inventory Management App</h3>
+              <p>Mobile/Web app built with Flutter; includes AI-driven stock prediction and OCR-assisted scanning.</p>
+              <p class="muted">Tech: Flutter, Dart, Firebase, TensorFlow Lite</p>
+            </article>
+
+            <article class="project-card">
+              <h3>Real-time Tech News Update App</h3>
+              <p>News aggregation app with live updates, categories, and push notifications for Android.</p>
+              <p class="muted">Tech: Android, Kotlin, REST APIs, WebSockets</p>
+            </article>
+
+            <article class="project-card">
+              <h3>Java Algorithmic Solutions</h3>
+              <p>Collection of DSA implementations and LeetCode solutions in Java for interview prep.</p>
+              <p class="muted">Tech: Java, JUnit</p>
+            </article>
+
+            <article class="project-card">
+              <h3>ESP32 IoT Projects</h3>
+              <p>Embedded systems experiments with sensors, OTA updates and lightweight dashboards.</p>
+              <p class="muted">Tech: ESP32, Arduino IDE, MQTT</p>
+            </article>
+
+            <article class="project-card project-doodle">
+              <h3>Interactive Web UI</h3>
+              <p>Animated login page with an interactive doodle and micro-interactions.</p>
+              <div class="mini-doodle" aria-hidden="true"></div>
+              <p class="muted">Tech: HTML, CSS, JS</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="section experience">
+        <div class="container">
+          <h2>Experience & Learning</h2>
+          <div class="experience-grid">
+            <div class="exp-card">
+              <h4>Anna University</h4>
+              <p>B.E. Computer Science (Current)</p>
+              <p class="muted">Relevant Coursework: Data Structures, C Programming, Web Development, AI Fundamentals</p>
+            </div>
+            <div class="exp-card">
+              <h4>Self-learning</h4>
+              <p>Advanced Flutter development, Android optimization, Machine Learning basics</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="testimonials" class="section testimonials">
+        <div class="container">
+          <h2>Testimonials & Achievements</h2>
+          <div class="test-grid">
+            <div class="test-card">
+              <p>Active contributor to personal tech projects; successfully deployed multiple mobile applications.</p>
+            </div>
+            <div class="test-card">
+              <p>Active on LeetCode and HackerEarth — regular problem-solving practice.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact">
+        <div class="container">
+          <h2>Contact</h2>
+          <p>Interested in collaborating or want to see code? Reach out.</p>
+          <div class="contact-grid">
+            <div>
+              <p><strong>Email:</strong> <a href="mailto:janiish@example.com">janiish@example.com</a></p>
+              <p><strong>LinkedIn:</strong> <a href="#">linkedin.com/in/janiish</a></p>
+              <p><strong>GitHub:</strong> <a href="#">github.com/janiish</a></p>
+              <p><strong>LeetCode:</strong> <a href="#">leetcode.com/janiish</a></p>
+            </div>
+            <div>
+              <a class="btn primary" href="mailto:janiish@example.com">Let's Connect</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>© <span id="year"></span> Janiish — Built with ❤️</div>
+        <div class="socials">
+          <a href="#" aria-label="GitHub">GitHub</a>
+          <a href="#" aria-label="LinkedIn">LinkedIn</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
